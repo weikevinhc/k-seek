@@ -1,0 +1,15 @@
+[package]
+name = "kseek"
+version = "0.3.0"
+edition = "2021"
+description = "k-seek version 5: de novo identification and quantification of short tandem repeats (satellite DNA) in short reads (Wei et al. 2014)."
+publish = false
+
+[dependencies]
+flate2 = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
