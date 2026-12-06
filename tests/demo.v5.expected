@@ -1,0 +1,6 @@
+r1_TTAGGG_100nt_one_deletion	GTTAGG=16
+r2_TTAGGG_150nt_one_deletion	GGTTAG=25
+r3_AAGAG_100nt_one_deletion	AGAGA=20
+r4_AAGAG_150nt_one_deletion	AGAGA=30
+r5_TTTAGGG_one_substituted_unit	TTTAGGG=14
+r6_TTTAGGG_clean_control	TTTAGGG=14
